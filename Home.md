@@ -5,7 +5,7 @@ Benvenuti nella wiki della Mod RealEE!
 * Grilled carrot
 * Crumpled plant
 * Charred plant
-* Calorifero
+* [Calorifero](https://github.com/RAD750/RealEE/wiki/Calorifero)
 * Mixed oxide (MOX)
 * Lightly enriched uranium
 
