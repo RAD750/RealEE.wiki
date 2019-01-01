@@ -1,0 +1,4 @@
+L'uranio leggermente arricchito è composto da 5% di uranio-235 (fissile) e 95% uranio-238. Produce il doppio della corrente dell'uranio naturale, e scalda uguale.
+
+Al momento non è craftabile, tuttavia il crafting previsto richiederà lo scioglimento dell'uranio naturale (lingotto) con acido nitrico per ottenere nitrato di uranile, e la successiva reazione di nitrato di uranile con idrogeno e fluoro in un reattore chimico apposito per la produzione di esafluoruro di uranio.
+Il materiale prodotto viene infine centrifugato in un'apposita centrifuga di arricchimento (separata quella Gregtech) per ottenere uranio leggermente arricchito.
