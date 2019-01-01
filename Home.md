@@ -14,7 +14,7 @@ Benvenuti nella wiki della Mod RealEE!
 
 ## Oggetti non ancora presenti nel gioco
 
-* RTG
+* [RTG](https://github.com/RAD750/RealEE/wiki/RTG)
 * [Collettore riscaldamento](https://github.com/RAD750/RealEE/wiki/Collettore-riscaldamento)
 * [Tubo Multistrato](https://github.com/RAD750/RealEE/wiki/Tubo-Multistrato)
 
