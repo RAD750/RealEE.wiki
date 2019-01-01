@@ -5,7 +5,16 @@ Benvenuti nella wiki della Mod RealEE!
 * Grilled carrot
 * Crumpled plant
 * Charred plant
+
+## Oggetti presenti nel gioco ma ancora in via di sviluppo
 * [Calorifero](https://github.com/RAD750/RealEE/wiki/Calorifero)
-* Mixed oxide (MOX)
-* Lightly enriched uranium
+* [Mixed oxide (MOX)](https://github.com/RAD750/RealEE/wiki/Mixed-oxide-(MOX))
+* [Lightly enriched uranium (LEU)](https://github.com/RAD750/RealEE/wiki/Lightly-enriched-uranium-(LEU))
+* [Emergency Flare](https://github.com/RAD750/RealEE/wiki/Emergency-flare)
+
+## Oggetti non ancora presenti nel gioco
+
+* RTG
+* [Collettore riscaldamento](https://github.com/RAD750/RealEE/wiki/Collettore-riscaldamento)
+* [Tubo Multistrato](https://github.com/RAD750/RealEE/wiki/Tubo-Multistrato)
 
