@@ -3,8 +3,8 @@ Benvenuti nella wiki della Mod RealEE!
 ## Oggetti implementati:
 * [Torn paper](https://github.com/RAD750/RealEE/wiki/Carta-straccia-(Torn-paper))
 * Grilled carrot
-* Crumpled plant
-* Charred plant
+* [Crumpled plant](https://github.com/RAD750/RealEE/wiki/Crumpled-plant)
+* [Charred plant](https://github.com/RAD750/RealEE/wiki/Charred-plant)
 
 ## Oggetti presenti nel gioco ma ancora in via di sviluppo
 * [Calorifero](https://github.com/RAD750/RealEE/wiki/Calorifero)
