@@ -21,6 +21,6 @@ Benvenuti nella wiki della Mod RealEE!
 ## Oggetti classificati
 
 * Project Eolo
-* Project Rankine
+* Project Brayton
 * Project Pelton-Francis-Kaplan
 * Project Parsons
