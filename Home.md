@@ -18,3 +18,9 @@ Benvenuti nella wiki della Mod RealEE!
 * [Collettore riscaldamento](https://github.com/RAD750/RealEE/wiki/Collettore-riscaldamento)
 * [Tubo Multistrato](https://github.com/RAD750/RealEE/wiki/Tubo-Multistrato)
 
+## Oggetti classificati
+
+* Project Eolo
+* Project Rankine
+* Project Pelton-Francis-Kaplan
+* Project Parsons
