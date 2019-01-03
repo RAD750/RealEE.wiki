@@ -24,3 +24,10 @@ Benvenuti nella wiki della Mod RealEE!
 * Project Brayton
 * Project Pelton-Francis-Kaplan
 * Project Parsons
+
+## Altro non ancora implementato
+* Intossicazione da eccesso di vitamine
+* Diabete
+* Intossicazione da eccesso di carotene
+* Ipotranemia
+* Scorbuto
