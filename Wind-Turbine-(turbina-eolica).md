@@ -1,6 +1,6 @@
 La turbina eolica è una struttura in grado di convertire l'energia cinetica dell'aria (eolica) in energia elettrica.
 
-Il funzionamento è molto complesso e verrà dettagliato nella sezione Funzionamento
+Il funzionamento è molto realistico (quindi complesso) ed è dettagliato nella sezione Funzionamento.
 
 ## Oggetti presenti
 
@@ -45,3 +45,21 @@ Questo oggetto serve per il montaggio della turbina eolica. Il procedimento esat
 3. Fare clic destro con la fondamenta sul cubo dove si desidera montare la turbina. Appare del cemento.
 4. Fare clic destro con la turbina eolica sulle fondamenta. Appare la turbina intera.
 5. Collegare un cavo di fibra di vetro o superiore al cubo direttamente sottostante le fondamenta.
+
+##Funzionamento
+
+### Turbina
+La turbina nel gioco rappresenta un modello di una turbina Ades bipala da 130 kW. La potenza massima di 130 kW viene raggiunta solo con venti di burrasca (25 m/s oppure forza 10 Beaufort). Oltre 25 m/s, la turbina va in imbardata e quindi la produzione è zero.
+
+Con velocità di vento basse (meno di 2 Beaufort) la turbina potrebbe produrre poca o nessuna potenza, perché la velocità delle pale non è sufficiente ad eccitare l'alternatore.
+
+Con velocità comprese tra 2 e 10 Beaufort la turbina eroga potenza in modo proporzionale alla velocità del vento.
+
+### Vento
+E' stato simulato il vento quanto più realisticamente possibile: non dipende infatti più dall'altitudine come nelle turbine IC², ma da una combinazioni di parametri quali l' ora del giorno, il bioma, il caso ed i fenomeni atmosferici eventualmente presenti.
+
+**Biomi**
+Ogni bioma ha o meno il suo vento caratteristico: gli oceani sono caratterizzati dagli alisei, la taiga dai venti polari, i deserti e le pianure da venti molto variabili di origine termica.
+
+Di seguito una tabella riassuntiva (PROVVISORIA):
+![immagine](https://user-images.githubusercontent.com/12469744/50722301-1f3de180-10cd-11e9-8e21-fd118ab044ac.png)
