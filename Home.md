@@ -5,7 +5,7 @@ Benvenuti nella wiki della Mod RealEE!
 * [Grilled carrot](https://github.com/RAD750/RealEE/wiki/Grilled-carrot)
 * [Crumpled plant](https://github.com/RAD750/RealEE/wiki/Crumpled-plant)
 * [Charred plant](https://github.com/RAD750/RealEE/wiki/Charred-plant)
-* [Wind turbine](https://github.com/RAD750/RealEE/wiki/Wind-Turbine-(turbina-eolica)
+* [Wind turbine](https://github.com/RAD750/RealEE/wiki/Wind-Turbine-(turbina-eolica))
 
 ## Oggetti presenti nel gioco ma ancora in via di sviluppo
 * [Calorifero](https://github.com/RAD750/RealEE/wiki/Calorifero)
