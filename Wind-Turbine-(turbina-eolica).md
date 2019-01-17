@@ -8,7 +8,8 @@ Il funzionamento è molto realistico (quindi complesso) ed è dettagliato nella 
 Questo strumento portatile misura la forza attuale del vento. 
 **ATTENZIONE**: La forza del vento misurata dall'anemometro è misurata a terra e potrebbe pertanto essere notevolmente diversa da quella rilevata dalla turbina, che si trova a oltre 15 metri di altezza.
 
-Crafting buggato, vedi [bug report](https://github.com/RAD750/RealEE/issues/6)
+![immagine](https://user-images.githubusercontent.com/12469744/51335630-dd287e80-1a82-11e9-8c66-777445261a7b.png)
+
 
 ### Wind Turbine Baseplate (fondamenta della turbina eolica)
 Questo oggetto permette di scavare e colare una fondamenta di cemento adatta per poter montare la turbina.
