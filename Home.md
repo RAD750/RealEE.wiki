@@ -1,4 +1,6 @@
-Benvenuti nella wiki della Mod RealEE!
+# Benvenuti nella wiki della Mod RealEE!
+![immagine](https://user-images.githubusercontent.com/12469744/54308589-9791b900-45ce-11e9-8f7e-3925c4a730e9.png)
+Parco eolico off-shore MarX Energy, al largo di Lynnfield
 
 ## Oggetti implementati:
 * [Torn paper](https://github.com/RAD750/RealEE/wiki/Carta-straccia-(Torn-paper))
