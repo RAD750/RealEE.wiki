@@ -8,6 +8,7 @@ Parco eolico off-shore MarX Energy, al largo di Lynnfield
 * [Crumpled plant](https://github.com/RAD750/RealEE/wiki/Crumpled-plant)
 * [Charred plant](https://github.com/RAD750/RealEE/wiki/Charred-plant)
 * [Wind turbine](https://github.com/RAD750/RealEE/wiki/Wind-Turbine-(turbina-eolica))
+* [Micro Hydro Turbine](https://github.com/RAD750/RealEE/wiki/Micro-Hydro-Turbine
 
 ## Oggetti presenti nel gioco ma ancora in via di sviluppo
 * [Calorifero](https://github.com/RAD750/RealEE/wiki/Calorifero)
@@ -26,7 +27,7 @@ Parco eolico off-shore MarX Energy, al largo di Lynnfield
 ## Oggetti classificati
 
 * Project Brayton
-* Project Pelton-Francis-Kaplan
+* Project Francis-Kaplan
 * Project Parsons
 
 ## Altro non ancora implementato
